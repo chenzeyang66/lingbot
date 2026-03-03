@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: lingbotvla
+Version: 0.0.1
+Summary: LingBot-VLA: A Pragmatic VLA Foundation Model
+Home-page: https://www.robbyant.com
+Author: Robbyant Team
+Author-email: Robbyant Team <lf419501@antgroup.com>
+License-Expression: Apache-2.0
+Requires-Python: >=3.8.0
+License-File: LICENSE
+Requires-Dist: torchdata<1.0,>=0.8.0
+Requires-Dist: blobfile>=3.0.0
+Dynamic: author
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python

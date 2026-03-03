@@ -1,0 +1,5 @@
+{
+    "python.defaultInterpreterPath": "/home/chenzeyang/anaconda3/envs/lingbot-vla/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python.condaPath": "/home/chenzeyang/anaconda3/bin/conda"
+}

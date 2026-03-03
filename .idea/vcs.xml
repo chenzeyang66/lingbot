@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/lerobot" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lerobot/lingbot-vla" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lerobot/lingbot-vla/lingbotvla/models/vla/vision_models/MoGe" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lerobot/lingbot-vla/lingbotvla/models/vla/vision_models/lingbot-depth" vcs="Git" />
+  </component>
+</project>
